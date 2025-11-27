@@ -1,0 +1,5 @@
+# created by virtualenv automatically
+.venv/
+.idea/
+__pychache__/
+*pyc
